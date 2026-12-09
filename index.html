@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GenshinPiano 和以撒的结合成就清单。">
+  <meta name="theme-color" content="#11171a">
+  <link rel="canonical" href="https://tozyx.github.io/">
+  <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
+  <title>tozyx</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./">tozyx</a>
+    <div class="topbar-actions">
+      <button class="language" type="button" id="language" aria-label="Switch to English" hidden>EN</button>
+      <a class="profile" href="https://github.com/tozyx" data-label="profile">GitHub</a>
+    </div>
+  </header>
+
+  <main class="showcase" aria-label="站点" data-label="showcase">
+    <div class="slides" id="slides" tabindex="0" role="region" aria-label="浏览站点" data-label="browse" aria-keyshortcuts="ArrowLeft ArrowRight Home End">
+      <section class="slide piano" aria-labelledby="piano-title">
+        <div class="art piano-art" aria-hidden="true">
+          <img src="assets/piano-zh.png" width="1475" height="898" alt="">
+        </div>
+        <div class="copy">
+          <h1 class="title" id="piano-title" lang="en">GenshinPiano</h1>
+          <p class="summary" data-text="pianoSummary">编辑乐谱、在线练琴，或在 Windows 上演奏。</p>
+          <div class="actions">
+            <a class="primary" id="piano-link" href="https://tozyx.github.io/GenshinPianoPage/" data-text="pianoAction">进入官网</a>
+            <a class="secondary" href="https://github.com/tozyx/GenshinPiano" data-text="source" data-label="pianoSource">源码</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide isaac" aria-labelledby="isaac-title">
+        <div class="art isaac-art" aria-hidden="true">
+          <div class="achievement-art">
+            <span class="achievement-total">641</span>
+            <div class="art-list">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+        <div class="copy">
+          <h2 class="title" id="isaac-title" data-text="isaacTitle">以撒的结合<br>成就清单</h2>
+          <p class="summary" data-text="isaacSummary">查找解锁条件，记录成就进度，支持 Steam 和存档导入。</p>
+          <div class="actions">
+            <a class="primary" href="https://isaac641.pages.dev/" data-text="isaacAction">打开清单</a>
+            <a class="secondary" href="https://github.com/tozyx/isaac-achievements" data-text="source" data-label="isaacSource">源码</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <nav class="switcher" id="switcher" aria-label="切换站点" data-label="switcher" hidden>
+      <span class="switcher-highlight" aria-hidden="true"></span>
+      <button type="button" aria-controls="slides" aria-pressed="true">GenshinPiano</button>
+      <button type="button" aria-controls="slides" aria-pressed="false" data-text="isaacShort">以撒成就</button>
+    </nav>
+  </main>
+</body>
+</html>
