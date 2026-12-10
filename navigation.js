@@ -5,6 +5,7 @@ const translations = {
     browse: '浏览站点',
     switcher: '切换站点',
     pianoSummary: '编辑乐谱、在线练琴，或在 Windows 上演奏。',
+    pianoArtAlt: 'GenshinPiano 乐谱编辑器，蓝色音符排列在钢琴卷帘网格上',
     pianoAction: '进入官网',
     pianoSource: '查看 GenshinPiano 源码',
     isaacTitle: ['以撒的结合', '成就清单'],
@@ -20,6 +21,7 @@ const translations = {
     browse: 'Browse websites',
     switcher: 'Switch websites',
     pianoSummary: 'Edit scores, practice online, and play on Windows.',
+    pianoArtAlt: 'GenshinPiano score editor with blue notes on a piano roll grid',
     pianoAction: 'Visit website',
     pianoSource: 'View GenshinPiano source code',
     isaacTitle: ['Isaac', 'Achievements'],
@@ -82,6 +84,7 @@ function applyLanguage(locale) {
   }
   pianoLink.href = 'https://tozyx.github.io/GenshinPianoPage/' + (locale === 'en' ? 'en/' : '');
   pianoArt.src = locale === 'en' ? 'assets/piano-en.png' : 'assets/piano-zh.png';
+  pianoArt.alt = strings.pianoArtAlt;
   languageButton.textContent = locale === 'en' ? '中文' : 'EN';
   languageButton.lang = locale === 'en' ? 'zh-CN' : 'en';
   languageButton.setAttribute('aria-label', locale === 'en' ? '切换至中文' : 'Switch to English');
