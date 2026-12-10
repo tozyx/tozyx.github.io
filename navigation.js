@@ -35,6 +35,14 @@ const preferenceKey = 'tozyx-language';
 const languageButton = document.querySelector('#language');
 const pianoLink = document.querySelector('#piano-link');
 const pianoArt = document.querySelector('.piano-art img');
+const descriptionMeta = document.querySelector('meta[name="description"]');
+const metadata = {
+  zh: { title: document.title, description: descriptionMeta.content },
+  en: {
+    title: 'tozyx Projects | GenshinPiano and Isaac Achievements',
+    description: 'Explore GenshinPiano for score editing and online practice, or use the Isaac Achievements checklist to find unlock requirements and track your progress.',
+  },
+};
 
 function chooseLanguage() {
   try {
@@ -54,6 +62,8 @@ function chooseLanguage() {
 function applyLanguage(locale) {
   const strings = translations[locale];
   document.documentElement.lang = locale === 'zh' ? 'zh-CN' : 'en';
+  document.title = metadata[locale].title;
+  descriptionMeta.content = metadata[locale].description;
   for (const element of document.querySelectorAll('[data-text]')) {
     const value = strings[element.dataset.text];
     if (Array.isArray(value)) {
