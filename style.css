@@ -24,7 +24,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   padding: 1.45rem var(--gutter);
   padding-top: max(1.45rem, env(safe-area-inset-top));
 }
-.wordmark { font-size: 1.3rem; font-weight: 750; letter-spacing: -.045em; }
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  font-size: 1.3rem;
+  font-weight: 750;
+  letter-spacing: -.045em;
+}
 .topbar-actions { display: flex; align-items: center; gap: .65rem; }
 .language, .profile {
   min-height: 2.75rem;
